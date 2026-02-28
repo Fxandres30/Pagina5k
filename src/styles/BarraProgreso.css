@@ -31,7 +31,7 @@
 }
 
 .reservados {
-  background: #fdd11e;   /* amarillo fuerte */
+  background: #921414;   /* amarillo fuerte */
 }
 
 .libres {
@@ -89,7 +89,7 @@
 }
 
 .color.reservados {
-  border-left: 2px solid #fdd11e;
+  border-left: 2px solid #921414;
   color: #92400e;
 }
 
