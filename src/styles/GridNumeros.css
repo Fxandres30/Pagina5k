@@ -58,21 +58,21 @@
    ESTADOS
 ======================================== */
 .botonNumero.libre {
-  background: #85a9b8;
+  background: #97c1d4;
   color: #000000;
   border-color: #0a656b;
 }
 
 .botonNumero.reservado {
-      background: #921414;
+      background: #b30101d7;
     border-color: #131313;
-    color: #921414;
+    color: #b5000000;
 }
 
 .botonNumero.pagado {
       background: #139638;
     border-color: #14532d;
-    color:#139638;
+    color: #139638
 }
 
 .botonNumero.temporal {
